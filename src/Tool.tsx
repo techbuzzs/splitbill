@@ -39,7 +39,7 @@ export default function Tool(){
  const update=(next:Inputs)=>{setInputs(next);if(model.autoSave) save({inputs:next,saved:value.saved});};
  const change=(key:string,value:string)=>update({...inputs,[key]:value});
  async function copy(){
-  try{if(result?.text){await shareText(result.text);setNotice("Copied.");trackEvent("activate");trackEvent("share");}}
+  try{if(result?.text){await shareText(result.text);setNotice("Copied.");trackEvent("activate");}}
   catch{setNotice("Clipboard unavailable. Select the text to copy it.");}
  }
  async function exportFile(file:{name:string;blob:Blob;share?:boolean}){
