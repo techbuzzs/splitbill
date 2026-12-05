@@ -9,10 +9,11 @@ export const themes = {
 export type Theme = keyof typeof themes;
 
 export const APP_CONFIG = {
-  APP_ID: "starter",
-  APP_SLUG: "focus-planner",
-  APP_NAME: "Focus Planner",
-  APP_SHORT_NAME: "Focus",
-  APP_TAGLINE: "Plan your focus time and breaks in one place.",
+  APP_ID: "83",
+  APP_SLUG: "splitbill",
+  APP_NAME: "Offline Bill Splitter",
+  APP_SHORT_NAME: "SplitBill",
+  APP_TAGLINE: "Split group trip and roommate expenses offline with minimal-transaction debt simplification and UPI links.",
+  CATEGORY: "utilities",
   DEFAULT_THEME: "paper-light" as Theme,
 };

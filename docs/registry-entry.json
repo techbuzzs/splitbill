@@ -1,0 +1,21 @@
+{
+  "id": "83",
+  "slug": "splitbill",
+  "name": "Offline Bill Splitter",
+  "tagline": "Split group trip and roommate expenses offline with minimal-transaction debt simplification and UPI links.",
+  "category": "utilities",
+  "status": "incubating",
+  "hosting": "github-pages",
+  "primaryUrl": "https://splitbill.004044.xyz",
+  "secondaryUrl": "https://splitbill.004044.xyz",
+  "related": [
+    "84",
+    "86",
+    "51"
+  ],
+  "tags": [
+    "web",
+    "pwa",
+    "android"
+  ]
+}
